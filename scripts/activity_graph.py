@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw a GitHub activity line graph (last 31 days) as an SVG.
+"""Draw a GitHub activity line graph (last 365 days) as an SVG.
 
 Reads daily contribution counts from the GitHub GraphQL API and writes
 assets/activity-graph.svg. Needs GITHUB_TOKEN (the Actions token works).
@@ -12,7 +12,9 @@ import sys
 import urllib.request
 
 USER = os.environ.get("GRAPH_USER", "Quaid5050")
-DAYS = int(os.environ.get("GRAPH_DAYS", "31"))
+# The GraphQL API allows at most one year between `from` and `to`.
+DAYS = min(int(os.environ.get("GRAPH_DAYS", "365")), 365)
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 OUT = os.environ.get("GRAPH_OUT", "assets/activity-graph.svg")
 
 # GitHub dark palette (like the old "github-compact" theme)
@@ -70,14 +72,23 @@ def svg(days):
         out.append(f'<text x="{PAD_L - 10}" y="{y + 4:.1f}" fill="{TEXT}" font-family="Segoe UI,Helvetica,Arial,sans-serif" '
                    f'font-size="12" text-anchor="end">{top - step * k}</text>')
     out.append(f'<polygon points="{area}" fill="{AREA}" fill-opacity="0.15"/>')
-    out.append(f'<polyline points="{pts}" fill="none" stroke="{LINE}" stroke-width="2.5" stroke-linejoin="round"/>')
-    for x, y, d in zip(xs, ys, days):
-        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" fill="{POINT}">'
+    out.append(f'<polyline points="{pts}" fill="none" stroke="{LINE}" stroke-width="{1.6 if len(days) > 45 else 2.5}" stroke-linejoin="round"/>')
+    long_range = len(days) > 45
+    for i, (x, y, d) in enumerate(zip(xs, ys, days)):
+        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{1.6 if long_range else 3.5}" fill="{POINT}">'
                    f'<title>{d["date"]}: {d["contributionCount"]}</title></circle>')
+        day, month = int(d["date"][8:]), int(d["date"][5:7])
+        if long_range:
+            # One label per month, on its first day (or the first day shown).
+            if day != 1 and i != 0:
+                continue
+            label = MONTHS[month - 1] + (f" {d['date'][2:4]}" if month == 1 or i == 0 else "")
+        else:
+            label = str(day)
         out.append(f'<text x="{x:.1f}" y="{base + 20}" fill="{TEXT}" font-family="Segoe UI,Helvetica,Arial,sans-serif" '
-                   f'font-size="11" text-anchor="middle">{int(d["date"][8:])}</text>')
+                   f'font-size="11" text-anchor="{"start" if long_range else "middle"}">{label}</text>')
     out.append(f'<text x="{W / 2}" y="{H - 8}" fill="{TEXT}" font-family="Segoe UI,Helvetica,Arial,sans-serif" '
-               f'font-size="12" text-anchor="middle">Days</text>')
+               f'font-size="12" text-anchor="middle">{"Last 12 months" if long_range else "Days"}</text>')
     out.append(f'<text x="18" y="{PAD_T + ph / 2}" fill="{TEXT}" font-family="Segoe UI,Helvetica,Arial,sans-serif" '
                f'font-size="12" text-anchor="middle" transform="rotate(-90 18 {PAD_T + ph / 2})">Contributions</text>')
     out.append("</svg>")
