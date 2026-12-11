@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Quaid5050 contributions in the last 31 days">
+<rect width="1200" height="360" rx="6" fill="#0d1117"/>
+<text x="600.0" y="34" fill="#58a6ff" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle">Quaid5050's Contribution Graph</text>
+<line x1="60" y1="60.0" x2="1170" y2="60.0" stroke="#21262d"/>
+<text x="50" y="64.0" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">352</text>
+<line x1="60" y1="122.5" x2="1170" y2="122.5" stroke="#21262d"/>
+<text x="50" y="126.5" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">264</text>
+<line x1="60" y1="185.0" x2="1170" y2="185.0" stroke="#21262d"/>
+<text x="50" y="189.0" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">176</text>
+<line x1="60" y1="247.5" x2="1170" y2="247.5" stroke="#21262d"/>
+<text x="50" y="251.5" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">88</text>
+<line x1="60" y1="310.0" x2="1170" y2="310.0" stroke="#21262d"/>
+<text x="50" y="314.0" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">0</text>
+<polygon points="60.0,310 60.0,305.7 97.0,61.4 134.0,147.4 171.0,305.0 208.0,267.4 245.0,304.3 282.0,304.3 319.0,298.6 356.0,280.9 393.0,255.3 430.0,244.7 467.0,212.0 504.0,294.4 541.0,306.4 578.0,307.9 615.0,268.8 652.0,185.0 689.0,229.0 726.0,290.8 763.0,262.4 800.0,307.2 837.0,308.6 874.0,263.1 911.0,287.3 948.0,165.8 985.0,310.0 1022.0,107.6 1059.0,278.8 1096.0,233.3 1133.0,217.0 1170.0,201.3 1170.0,310" fill="#26a641" fill-opacity="0.15"/>
+<polyline points="60.0,305.7 97.0,61.4 134.0,147.4 171.0,305.0 208.0,267.4 245.0,304.3 282.0,304.3 319.0,298.6 356.0,280.9 393.0,255.3 430.0,244.7 467.0,212.0 504.0,294.4 541.0,306.4 578.0,307.9 615.0,268.8 652.0,185.0 689.0,229.0 726.0,290.8 763.0,262.4 800.0,307.2 837.0,308.6 874.0,263.1 911.0,287.3 948.0,165.8 985.0,310.0 1022.0,107.6 1059.0,278.8 1096.0,233.3 1133.0,217.0 1170.0,201.3" fill="none" stroke="#26a641" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="60.0" cy="305.7" r="3.5" fill="#e6edf3"><title>2026-11-11: 6</title></circle>
+<text x="60.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">11</text>
+<circle cx="97.0" cy="61.4" r="3.5" fill="#e6edf3"><title>2026-11-12: 350</title></circle>
+<text x="97.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">12</text>
+<circle cx="134.0" cy="147.4" r="3.5" fill="#e6edf3"><title>2026-11-13: 229</title></circle>
+<text x="134.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">13</text>
+<circle cx="171.0" cy="305.0" r="3.5" fill="#e6edf3"><title>2026-11-14: 7</title></circle>
+<text x="171.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">14</text>
+<circle cx="208.0" cy="267.4" r="3.5" fill="#e6edf3"><title>2026-11-15: 60</title></circle>
+<text x="208.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">15</text>
+<circle cx="245.0" cy="304.3" r="3.5" fill="#e6edf3"><title>2026-11-16: 8</title></circle>
+<text x="245.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">16</text>
+<circle cx="282.0" cy="304.3" r="3.5" fill="#e6edf3"><title>2026-11-17: 8</title></circle>
+<text x="282.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">17</text>
+<circle cx="319.0" cy="298.6" r="3.5" fill="#e6edf3"><title>2026-11-18: 16</title></circle>
+<text x="319.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">18</text>
+<circle cx="356.0" cy="280.9" r="3.5" fill="#e6edf3"><title>2026-11-19: 41</title></circle>
+<text x="356.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">19</text>
+<circle cx="393.0" cy="255.3" r="3.5" fill="#e6edf3"><title>2026-11-20: 77</title></circle>
+<text x="393.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">20</text>
+<circle cx="430.0" cy="244.7" r="3.5" fill="#e6edf3"><title>2026-11-21: 92</title></circle>
+<text x="430.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">21</text>
+<circle cx="467.0" cy="212.0" r="3.5" fill="#e6edf3"><title>2026-11-22: 138</title></circle>
+<text x="467.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">22</text>
+<circle cx="504.0" cy="294.4" r="3.5" fill="#e6edf3"><title>2026-11-23: 22</title></circle>
+<text x="504.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">23</text>
+<circle cx="541.0" cy="306.4" r="3.5" fill="#e6edf3"><title>2026-11-24: 5</title></circle>
+<text x="541.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">24</text>
+<circle cx="578.0" cy="307.9" r="3.5" fill="#e6edf3"><title>2026-11-25: 3</title></circle>
+<text x="578.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">25</text>
+<circle cx="615.0" cy="268.8" r="3.5" fill="#e6edf3"><title>2026-11-26: 58</title></circle>
+<text x="615.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">26</text>
+<circle cx="652.0" cy="185.0" r="3.5" fill="#e6edf3"><title>2026-11-27: 176</title></circle>
+<text x="652.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">27</text>
+<circle cx="689.0" cy="229.0" r="3.5" fill="#e6edf3"><title>2026-11-28: 114</title></circle>
+<text x="689.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">28</text>
+<circle cx="726.0" cy="290.8" r="3.5" fill="#e6edf3"><title>2026-11-29: 27</title></circle>
+<text x="726.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">29</text>
+<circle cx="763.0" cy="262.4" r="3.5" fill="#e6edf3"><title>2026-11-30: 67</title></circle>
+<text x="763.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">30</text>
+<circle cx="800.0" cy="307.2" r="3.5" fill="#e6edf3"><title>2026-12-01: 4</title></circle>
+<text x="800.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">1</text>
+<circle cx="837.0" cy="308.6" r="3.5" fill="#e6edf3"><title>2026-12-02: 2</title></circle>
+<text x="837.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">2</text>
+<circle cx="874.0" cy="263.1" r="3.5" fill="#e6edf3"><title>2026-12-03: 66</title></circle>
+<text x="874.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">3</text>
+<circle cx="911.0" cy="287.3" r="3.5" fill="#e6edf3"><title>2026-12-04: 32</title></circle>
+<text x="911.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">4</text>
+<circle cx="948.0" cy="165.8" r="3.5" fill="#e6edf3"><title>2026-12-05: 203</title></circle>
+<text x="948.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">5</text>
+<circle cx="985.0" cy="310.0" r="3.5" fill="#e6edf3"><title>2026-12-06: 0</title></circle>
+<text x="985.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">6</text>
+<circle cx="1022.0" cy="107.6" r="3.5" fill="#e6edf3"><title>2026-12-07: 285</title></circle>
+<text x="1022.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">7</text>
+<circle cx="1059.0" cy="278.8" r="3.5" fill="#e6edf3"><title>2026-12-08: 44</title></circle>
+<text x="1059.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">8</text>
+<circle cx="1096.0" cy="233.3" r="3.5" fill="#e6edf3"><title>2026-12-09: 108</title></circle>
+<text x="1096.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">9</text>
+<circle cx="1133.0" cy="217.0" r="3.5" fill="#e6edf3"><title>2026-12-10: 131</title></circle>
+<text x="1133.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">10</text>
+<circle cx="1170.0" cy="201.3" r="3.5" fill="#e6edf3"><title>2026-12-11: 153</title></circle>
+<text x="1170.0" y="330" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle">11</text>
+<text x="600.0" y="352" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle">Days</text>
+<text x="18" y="185.0" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 18 185.0)">Contributions</text>
+</svg>
