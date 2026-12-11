@@ -33,4 +33,5 @@ Here are some ideas to get you started:
 ### DevOps & Observability
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat&logo=k6&logoColor=white)
 
-[![Quaid Ahmed's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=quaid5050&theme=github-compact)](https://github.com/quaid5050/github-readme-activity-graph)
+### GitHub Contributions
+[![Quaid Ahmed's GitHub contributions](https://ghchart.rshah.org/Quaid5050)](https://github.com/Quaid5050)
