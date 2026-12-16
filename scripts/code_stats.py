@@ -18,7 +18,7 @@ SKIP=re.compile(r'(^|/)(vendor|node_modules|dist|build|\.next|Pods|generated|gen
 # Kept outside this public repo: ~/.config/code-card/skip.txt or $CODE_CARD_SKIP_FILE.
 _skip=os.environ.get('CODE_CARD_SKIP_FILE', os.path.expanduser('~/.config/code-card/skip.txt'))
 SKIP_REPOS={l.strip() for l in open(_skip)} if os.path.exists(_skip) else set()
-lang=collections.Counter(); dele=collections.Counter(); per_repo={}; month=collections.defaultdict(lambda:[0,0])
+lang=collections.Counter(); dele=collections.Counter(); per_repo={}; month=collections.defaultdict(lambda:[0,0]); month_lang=collections.defaultdict(collections.Counter)
 for url,d in repos:
     if url=='local' or url.removesuffix('.git').split('github.com')[-1].lstrip('/:') in SKIP_REPOS: continue
     try: ref=subprocess.run(['git','-C',d,'rev-parse','--abbrev-ref','origin/HEAD'],capture_output=True,text=True).stdout.strip() or 'HEAD'
@@ -39,9 +39,9 @@ for url,d in repos:
         if not L: continue
         a,de=int(p[0]),int(p[1])
         if a+de>20000: continue  # bulk imports / generated dumps
-        lang[L]+=a; dele[L]+=de; a_tot+=a; d_tot+=de; month[m][0]+=a; month[m][1]+=de
+        lang[L]+=a; dele[L]+=de; a_tot+=a; d_tot+=de; month[m][0]+=a; month[m][1]+=de; month_lang[m][L]+=a
     if a_tot or d_tot: per_repo[url]=(a_tot,d_tot)
-json.dump({'lang':lang,'del':dele,'repos':per_repo,'month':month},open(sys.argv[2],'w'))
+json.dump({'lang':lang,'del':dele,'repos':per_repo,'month':month,'month_lang':month_lang},open(sys.argv[2],'w'))
 print("repos with my code:",len(per_repo)); 
 for u,(a,d) in sorted(per_repo.items(),key=lambda x:-x[1][0]): print(f"  +{a:>8} -{d:>7}  {u.split('github.com')[-1].lstrip('/:')}")
 print("languages (+added):"); 

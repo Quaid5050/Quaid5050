@@ -7,7 +7,7 @@ Only totals are drawn; no repository names appear in the card.
 import json, sys, datetime
 d=json.load(open(sys.argv[1])); vis=dict(l.split() for l in open(sys.argv[2]))
 out=sys.argv[3]
-COL={'Dart':'#00B4AB','TypeScript':'#3178c6','C#':'#178600','Python':'#3572A5','Swift':'#F05138','Kotlin':'#A97BFF','PHP':'#4F5D95',
+COL={'Dart':'#00B4AB','TypeScript':'#3178c6','C#':'#178600','Python':'#ffd43b','Swift':'#F05138','Kotlin':'#A97BFF','PHP':'#4F5D95',
  'Go':'#00ADD8','JavaScript':'#f1e05a','HTML':'#e34c26','CSS':'#663399','Astro':'#ff5a03','Shell':'#89e051','SQL':'#e38c00','YAML':'#cb171e','Markdown':'#083fa1'}
 BG,CARD,TXT,MUT,GRID,GREEN,RED='#0d1117','#161b22','#e6edf3','#8b949e','#21262d','#3fb950','#f85149'
 F='font-family="Segoe UI,Helvetica,Arial,sans-serif"'
@@ -39,22 +39,38 @@ for i,(L,a) in enumerate(top):
          f'<rect x="140" y="{y+2}" width="370" height="16" rx="4" fill="{GRID}"/>',
          f'<rect x="140" y="{y+2}" width="{max(bw,3):.1f}" height="16" rx="4" fill="{COL.get(L,"#8b949e")}"/>',
          f'<text x="{150+max(bw,3):.1f}" y="{y+15}" fill="{MUT}" {F} font-size="12">+{k(a)} · {100*a/adds:.0f}%</text>']
-# months
-o.append(f'<text x="640" y="210" fill="{TXT}" {F} font-size="15" font-weight="600">Lines per month</text>')
+# languages by month: one stacked bar per month, coloured by language
+o.append(f'<text x="640" y="210" fill="{TXT}" {F} font-size="15" font-weight="600">Languages by month</text>')
 today=datetime.date.today(); months=[]
 for i in range(11,-1,-1):
     y,m=today.year,today.month-i
     while m<=0: m+=12; y-=1
     months.append(f"{y}-{m:02d}")
-mx2=max(max(d['month'].get(m,[0,0])) for m in months) or 1
-mid=370; bwid=34
+ML=d.get('month_lang',{})
+TOPN=[L for L,_ in sorted(code.items(),key=lambda x:-x[1])[:6]]
+def stack(m):
+    c=ML.get(m,{}); parts=[(L,c.get(L,0)) for L in TOPN]
+    parts.append(('Other',sum(v for L,v in c.items() if L in code and L not in TOPN)))
+    return [(L,v) for L,v in parts if v>0]
+tot={m:sum(v for _,v in stack(m)) for m in months}
+mx2=max(tot.values()) or 1
+base=446; H2=196; bwid=34
 for i,m in enumerate(months):
-    a,de=d['month'].get(m,[0,0]); x=650+i*44
-    ha=110*a/mx2; hd=110*de/mx2
-    o+= [f'<rect x="{x}" y="{mid-ha:.1f}" width="{bwid}" height="{ha:.1f}" rx="3" fill="{GREEN}"><title>{m}: +{a}</title></rect>',
-         f'<rect x="{x}" y="{mid+2}" width="{bwid}" height="{hd:.1f}" rx="3" fill="{RED}" fill-opacity="0.8"><title>{m}: −{de}</title></rect>',
-         f'<text x="{x+bwid/2}" y="{mid+132}" fill="{MUT}" {F} font-size="11" text-anchor="middle">{datetime.date(int(m[:4]),int(m[5:]),1).strftime("%b")}</text>']
-o.append(f'<line x1="645" y1="{mid+1}" x2="1170" y2="{mid+1}" stroke="{GRID}"/>')
+    x=650+i*44; y=base; t=tot[m]
+    label=datetime.date(int(m[:4]),int(m[5:]),1).strftime("%b")
+    o.append(f'<rect x="{x}" y="{base-H2}" width="{bwid}" height="{H2}" rx="3" fill="{CARD}"/>')
+    if t:
+        h=max(H2*t/mx2,4); scale=h/t
+        for L,v in stack(m):
+            hh=v*scale; y-=hh
+            o.append(f'<rect x="{x}" y="{y:.1f}" width="{bwid}" height="{hh:.1f}" fill="{COL.get(L,MUT)}"><title>{label}: {L} +{v}</title></rect>')
+        o.append(f'<text x="{x+bwid/2}" y="{y-6:.1f}" fill="{MUT}" {F} font-size="10" text-anchor="middle">{k(t)}</text>')
+    o.append(f'<text x="{x+bwid/2}" y="{base+18}" fill="{MUT}" {F} font-size="11" text-anchor="middle">{label}</text>')
+lx=650
+for L in TOPN+['Other']:
+    o+= [f'<rect x="{lx}" y="{base+32}" width="10" height="10" rx="2" fill="{COL.get(L,MUT)}"/>',
+         f'<text x="{lx+14}" y="{base+41}" fill="{MUT}" {F} font-size="11">{L}</text>']
+    lx+=14+len(L)*6.5+14
 # public vs private
 tot=priv+pub or 1; pw=1120*priv/tot
 o+= [f'<text x="40" y="528" fill="{TXT}" {F} font-size="13" font-weight="600">Private {100*priv/tot:.0f}%</text>',
