@@ -39,38 +39,27 @@ for i,(L,a) in enumerate(top):
          f'<rect x="140" y="{y+2}" width="370" height="16" rx="4" fill="{GRID}"/>',
          f'<rect x="140" y="{y+2}" width="{max(bw,3):.1f}" height="16" rx="4" fill="{COL.get(L,"#8b949e")}"/>',
          f'<text x="{150+max(bw,3):.1f}" y="{y+15}" fill="{MUT}" {F} font-size="12">+{k(a)} · {100*a/adds:.0f}%</text>']
-# languages by month: one stacked bar per month, coloured by language
-o.append(f'<text x="640" y="210" fill="{TXT}" {F} font-size="15" font-weight="600">Languages by month</text>')
-today=datetime.date.today(); months=[]
-for i in range(11,-1,-1):
-    y,m=today.year,today.month-i
-    while m<=0: m+=12; y-=1
-    months.append(f"{y}-{m:02d}")
-ML=d.get('month_lang',{})
-TOPN=[L for L,_ in sorted(code.items(),key=lambda x:-x[1])[:6]]
-def stack(m):
-    c=ML.get(m,{}); parts=[(L,c.get(L,0)) for L in TOPN]
-    parts.append(('Other',sum(v for L,v in c.items() if L in code and L not in TOPN)))
-    return [(L,v) for L,v in parts if v>0]
-tot={m:sum(v for _,v in stack(m)) for m in months}
-mx2=max(tot.values()) or 1
-base=446; H2=196; bwid=34
-for i,m in enumerate(months):
-    x=650+i*44; y=base; t=tot[m]
-    label=datetime.date(int(m[:4]),int(m[5:]),1).strftime("%b")
-    o.append(f'<rect x="{x}" y="{base-H2}" width="{bwid}" height="{H2}" rx="3" fill="{CARD}"/>')
-    if t:
-        h=max(H2*t/mx2,4); scale=h/t
-        for L,v in stack(m):
-            hh=v*scale; y-=hh
-            o.append(f'<rect x="{x}" y="{y:.1f}" width="{bwid}" height="{hh:.1f}" fill="{COL.get(L,MUT)}"><title>{label}: {L} +{v}</title></rect>')
-        o.append(f'<text x="{x+bwid/2}" y="{y-6:.1f}" fill="{MUT}" {F} font-size="10" text-anchor="middle">{k(t)}</text>')
-    o.append(f'<text x="{x+bwid/2}" y="{base+18}" fill="{MUT}" {F} font-size="11" text-anchor="middle">{label}</text>')
-lx=650
-for L in TOPN+['Other']:
-    o+= [f'<rect x="{lx}" y="{base+32}" width="10" height="10" rx="2" fill="{COL.get(L,MUT)}"/>',
-         f'<text x="{lx+14}" y="{base+41}" fill="{MUT}" {F} font-size="11">{L}</text>']
-    lx+=14+len(L)*6.5+14
+# a year of GitHub work: PRs, issues and reviews (from work_stats.py)
+W=json.load(open(sys.argv[4])) if len(sys.argv)>4 else {}
+o.append(f'<text x="640" y="210" fill="{TXT}" {F} font-size="15" font-weight="600">A year of GitHub work</text>')
+def pct(a,b): return f"{100*a/b:.0f}%" if b else "–"
+rows=[("Pull requests","#a371f7",W.get('prs_opened',0),"opened",W.get('prs_merged',0),"merged"),
+      ("Issues &amp; tickets","#3fb950",W.get('issues_opened',0),"opened",W.get('issues_closed',0),"closed")]
+for i,(name,c,a,al,b,bl) in enumerate(rows):
+    y=228+i*112
+    o+= [f'<rect x="640" y="{y}" width="530" height="98" rx="8" fill="{CARD}"/>',
+         f'<text x="660" y="{y+26}" fill="{MUT}" {F} font-size="13">{name}</text>',
+         f'<text x="660" y="{y+62}" fill="{TXT}" {F} font-size="30" font-weight="700">{a:,}</text>',
+         f'<text x="660" y="{y+84}" fill="{MUT}" {F} font-size="12">{al}</text>',
+         f'<text x="820" y="{y+62}" fill="{c}" {F} font-size="30" font-weight="700">{b:,}</text>',
+         f'<text x="820" y="{y+84}" fill="{MUT}" {F} font-size="12">{bl}</text>',
+         f'<rect x="980" y="{y+50}" width="170" height="10" rx="5" fill="{GRID}"/>',
+         f'<rect x="980" y="{y+50}" width="{170*(b/a if a else 0):.1f}" height="10" rx="5" fill="{c}"/>',
+         f'<text x="1150" y="{y+40}" fill="{MUT}" {F} font-size="11" text-anchor="end">{pct(b,a)} {bl}</text>']
+y=452
+o+= [f'<rect x="640" y="{y}" width="530" height="46" rx="8" fill="{CARD}"/>',
+     f'<text x="660" y="{y+29}" fill="{TXT}" {F} font-size="15" font-weight="700">{W.get("reviews",0):,}</text>',
+     f'<text x="{668+9*len(str(W.get("reviews",0)))}" y="{y+29}" fill="{MUT}" {F} font-size="13">pull requests of teammates reviewed</text>']
 # public vs private
 tot=priv+pub or 1; pw=1120*priv/tot
 o+= [f'<text x="40" y="528" fill="{TXT}" {F} font-size="13" font-weight="600">Private {100*priv/tot:.0f}%</text>',

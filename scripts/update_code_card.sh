@@ -16,7 +16,9 @@ python3 -I "$HERE/scripts/code_stats.py" "$WORK/repos.txt" "$WORK/stats.json" > 
 python3 -I -c "import json,sys;[print(u.split('github.com')[-1].lstrip('/:').removesuffix('.git')) for u in json.load(open(sys.argv[1]))['repos']]" "$WORK/stats.json" |
   while read -r r; do echo "$r $(gh repo view "$r" --json visibility -q .visibility 2>/dev/null || echo PRIVATE)"; done > "$WORK/vis.txt"
 
-python3 -I "$HERE/scripts/code_card.py" "$WORK/stats.json" "$WORK/vis.txt" "$HERE/assets/code-card.svg"
+python3 -I "$HERE/scripts/work_stats.py" "$WORK/work.json" > /dev/null
+
+python3 -I "$HERE/scripts/code_card.py" "$WORK/stats.json" "$WORK/vis.txt" "$HERE/assets/code-card.svg" "$WORK/work.json"
 
 cd "$HERE"
 git add assets/code-card.svg
