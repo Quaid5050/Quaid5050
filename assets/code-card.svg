@@ -3,10 +3,10 @@
 <text x="40" y="52" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700">A year in code</text>
 <text x="40" y="76" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">My own commits, public and private, last 12 months · counted per file, without lock, vendor and generated files</text>
 <rect x="40" y="96" width="265" height="78" rx="8" fill="#161b22"/>
-<text x="58" y="136" fill="#3fb950" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700">+789k</text>
+<text x="58" y="136" fill="#3fb950" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700">+793k</text>
 <text x="58" y="160" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">lines written</text>
 <rect x="325" y="96" width="265" height="78" rx="8" fill="#161b22"/>
-<text x="343" y="136" fill="#f85149" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700">−196k</text>
+<text x="343" y="136" fill="#f85149" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700">−197k</text>
 <text x="343" y="160" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">lines removed</text>
 <rect x="610" y="96" width="265" height="78" rx="8" fill="#161b22"/>
 <text x="628" y="136" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="28" font-weight="700">11</text>
@@ -18,67 +18,67 @@
 <text x="40" y="242" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Dart</text>
 <rect x="140" y="230" width="370" height="16" rx="4" fill="#21262d"/>
 <rect x="140" y="230" width="370.0" height="16" rx="4" fill="#00B4AB"/>
-<text x="520.0" y="243" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+239k · 30%</text>
+<text x="520.0" y="243" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+243k · 31%</text>
 <text x="40" y="270" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">TypeScript</text>
 <rect x="140" y="258" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="258" width="241.2" height="16" rx="4" fill="#3178c6"/>
-<text x="391.2" y="271" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+156k · 20%</text>
+<rect x="140" y="258" width="235.7" height="16" rx="4" fill="#3178c6"/>
+<text x="385.7" y="271" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+155k · 20%</text>
 <text x="40" y="298" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">C#</text>
 <rect x="140" y="286" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="286" width="155.4" height="16" rx="4" fill="#178600"/>
-<text x="305.4" y="299" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+101k · 13%</text>
-<text x="40" y="326" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Python</text>
+<rect x="140" y="286" width="154.9" height="16" rx="4" fill="#178600"/>
+<text x="304.9" y="299" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+102k · 13%</text>
+<text x="40" y="326" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Swift</text>
 <rect x="140" y="314" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="314" width="142.2" height="16" rx="4" fill="#ffd43b"/>
-<text x="292.2" y="327" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+92k · 12%</text>
-<text x="40" y="354" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Swift</text>
+<rect x="140" y="314" width="139.5" height="16" rx="4" fill="#F05138"/>
+<text x="289.5" y="327" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+92k · 12%</text>
+<text x="40" y="354" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Python</text>
 <rect x="140" y="342" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="342" width="140.9" height="16" rx="4" fill="#F05138"/>
-<text x="290.9" y="355" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+91k · 12%</text>
+<rect x="140" y="342" width="138.9" height="16" rx="4" fill="#ffd43b"/>
+<text x="288.9" y="355" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+91k · 12%</text>
 <text x="40" y="382" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Kotlin</text>
 <rect x="140" y="370" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="370" width="56.9" height="16" rx="4" fill="#A97BFF"/>
-<text x="206.9" y="383" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+37k · 5%</text>
+<rect x="140" y="370" width="56.8" height="16" rx="4" fill="#A97BFF"/>
+<text x="206.8" y="383" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+37k · 5%</text>
 <text x="40" y="410" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">PHP</text>
 <rect x="140" y="398" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="398" width="53.6" height="16" rx="4" fill="#4F5D95"/>
-<text x="203.6" y="411" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+35k · 4%</text>
+<rect x="140" y="398" width="52.8" height="16" rx="4" fill="#4F5D95"/>
+<text x="202.8" y="411" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+35k · 4%</text>
 <text x="40" y="438" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Go</text>
 <rect x="140" y="426" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="426" width="14.2" height="16" rx="4" fill="#00ADD8"/>
-<text x="164.2" y="439" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+9k · 1%</text>
+<rect x="140" y="426" width="14.8" height="16" rx="4" fill="#00ADD8"/>
+<text x="164.8" y="439" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+10k · 1%</text>
 <text x="40" y="466" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">HTML</text>
 <rect x="140" y="454" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="454" width="11.3" height="16" rx="4" fill="#e34c26"/>
-<text x="161.3" y="467" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+7k · 1%</text>
+<rect x="140" y="454" width="11.1" height="16" rx="4" fill="#e34c26"/>
+<text x="161.1" y="467" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+7k · 1%</text>
 <text x="40" y="494" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Astro</text>
 <rect x="140" y="482" width="370" height="16" rx="4" fill="#21262d"/>
-<rect x="140" y="482" width="9.4" height="16" rx="4" fill="#ff5a03"/>
-<text x="159.4" y="495" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+6k · 1%</text>
+<rect x="140" y="482" width="9.2" height="16" rx="4" fill="#ff5a03"/>
+<text x="159.2" y="495" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">+6k · 1%</text>
 <text x="640" y="210" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600">A year of GitHub work</text>
 <rect x="640" y="228" width="530" height="98" rx="8" fill="#161b22"/>
 <text x="660" y="254" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Pull requests</text>
-<text x="660" y="290" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">746</text>
+<text x="660" y="290" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">756</text>
 <text x="660" y="312" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">opened</text>
-<text x="820" y="290" fill="#a371f7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">699</text>
+<text x="820" y="290" fill="#a371f7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">713</text>
 <text x="820" y="312" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">merged</text>
 <rect x="980" y="278" width="170" height="10" rx="5" fill="#21262d"/>
-<rect x="980" y="278" width="159.3" height="10" rx="5" fill="#a371f7"/>
+<rect x="980" y="278" width="160.3" height="10" rx="5" fill="#a371f7"/>
 <text x="1150" y="268" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="end">94% merged</text>
 <rect x="640" y="340" width="530" height="98" rx="8" fill="#161b22"/>
 <text x="660" y="366" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Issues &amp; tickets</text>
-<text x="660" y="402" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">670</text>
+<text x="660" y="402" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">693</text>
 <text x="660" y="424" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">opened</text>
-<text x="820" y="402" fill="#3fb950" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">432</text>
+<text x="820" y="402" fill="#3fb950" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="700">445</text>
 <text x="820" y="424" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12">closed</text>
 <rect x="980" y="390" width="170" height="10" rx="5" fill="#21262d"/>
-<rect x="980" y="390" width="109.6" height="10" rx="5" fill="#3fb950"/>
+<rect x="980" y="390" width="109.2" height="10" rx="5" fill="#3fb950"/>
 <text x="1150" y="380" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="11" text-anchor="end">64% closed</text>
 <rect x="640" y="452" width="530" height="46" rx="8" fill="#161b22"/>
-<text x="660" y="481" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700">38</text>
+<text x="660" y="481" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700">34</text>
 <text x="686" y="481" fill="#8b949e" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">pull requests of teammates reviewed</text>
 <text x="40" y="528" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">Private 98%</text>
 <text x="1160" y="528" fill="#e6edf3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end">Public 2%</text>
 <rect x="40" y="536" width="1120" height="10" rx="5" fill="#58a6ff"/>
-<rect x="40" y="536" width="1099.8" height="10" rx="5" fill="#a371f7"/>
+<rect x="40" y="536" width="1099.9" height="10" rx="5" fill="#a371f7"/>
 </svg>
