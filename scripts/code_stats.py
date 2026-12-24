@@ -2,8 +2,8 @@
 """Count my own added/removed lines per language over the last 12 months.
 
 Usage: code_stats.py <repos.txt> <out.json>
-repos.txt lines are "<origin url>|<local path>". Counts the default branch,
-skips merges, lock/vendor/generated files and single-file changes over 20k lines.
+repos.txt lines are "<origin url>|<local path>". Counts the default branch
+plus my open pull requests (via `gh`), skips merges, lock/vendor/generated files and single-file changes over 20k lines.
 The JSON holds repo URLs, so keep it out of this repository.
 """
 import subprocess, sys, os, re, json, collections, datetime
@@ -40,6 +40,23 @@ for url,d in repos:
         a,de=int(p[0]),int(p[1])
         if a+de>20000: continue  # bulk imports / generated dumps
         lang[L]+=a; dele[L]+=de; a_tot+=a; d_tot+=de; month[m][0]+=a; month[m][1]+=de; month_lang[m][L]+=a
+    # Open pull requests: their lines are not on the default branch yet, so count their diff too.
+    # Uses the signed-in `gh`; the month is the month the PR was opened.
+    slug=url.removesuffix('.git').split('github.com')[-1].lstrip('/:')
+    if 'github.com' in url:
+        prs=subprocess.run(['gh','pr','list','-R',slug,'--author','@me','--state','open','--limit','100','--json','number,createdAt',
+                            '--jq','.[]|"\\(.number) \\(.createdAt)"'],capture_output=True,text=True).stdout.split('\n')
+        for pr in filter(None,prs):
+            num,created=pr.split(' ')
+            if created[:10]<since: continue
+            files=subprocess.run(['gh','api','--paginate',f'repos/{slug}/pulls/{num}/files','--jq','.[]|"\\(.additions)\t\\(.deletions)\t\\(.filename)"'],
+                                 capture_output=True,text=True).stdout.split('\n')
+            for line in filter(None,files):
+                a,de,f=line.split('\t',2); a,de=int(a),int(de)
+                if SKIP.search(f) or a+de>20000: continue
+                L=EXT.get('.blade.php' if f.endswith('.blade.php') else os.path.splitext(f)[1].lower())
+                if not L: continue
+                m=created[:7]; lang[L]+=a; dele[L]+=de; a_tot+=a; d_tot+=de; month[m][0]+=a; month[m][1]+=de; month_lang[m][L]+=a
     if a_tot or d_tot: per_repo[url]=(a_tot,d_tot)
 json.dump({'lang':lang,'del':dele,'repos':per_repo,'month':month,'month_lang':month_lang},open(sys.argv[2],'w'))
 print("repos with my code:",len(per_repo)); 
