@@ -13,7 +13,7 @@ AUTH=re.compile(r'quaid', re.I)
 EXT={'.go':'Go','.swift':'Swift','.kt':'Kotlin','.kts':'Kotlin','.dart':'Dart','.cs':'C#','.csproj':'C#','.ts':'TypeScript','.tsx':'TypeScript',
  '.js':'JavaScript','.jsx':'JavaScript','.mjs':'JavaScript','.php':'PHP','.py':'Python','.sql':'SQL','.astro':'Astro','.css':'CSS','.scss':'CSS',
  '.html':'HTML','.sh':'Shell','.yml':'YAML','.yaml':'YAML','.md':'Markdown','.rs':'Rust','.java':'Java','.m':'Objective-C','.vue':'Vue','.blade.php':'PHP'}
-SKIP=re.compile(r'(^|/)(vendor|node_modules|dist|build|\.next|Pods|generated|gen|\.dart_tool)/|\.(lock|min\.js|g\.dart|freezed\.dart|pb\.go|svg|snap)$|lock\.(json|yaml)$|Designer\.cs$|ModelSnapshot\.cs$|/Migrations/.*\.cs$|package-lock|yarn\.lock|pubspec\.lock|composer\.lock', re.I)
+SKIP=re.compile(r'(^|/)(vendor|node_modules|dist|build|\.next|Pods|generated|gen|\.dart_tool)/|\.(lock|min\.js|g\.dart|freezed\.dart|pb\.go|svg|snap)$|lock\.(json|yaml)$|Designer\.cs$|ModelSnapshot\.cs$|/Migrations/.*\.cs$|(^|/)l10n/app_localizations[^/]*\.dart$|(^|/)lib/api/src/|package-lock|yarn\.lock|pubspec\.lock|composer\.lock', re.I)
 # Repos to leave out (e.g. a monorepo that mirrors other repos), one owner/name per line.
 # Kept outside this public repo: ~/.config/code-card/skip.txt or $CODE_CARD_SKIP_FILE.
 _skip=os.environ.get('CODE_CARD_SKIP_FILE', os.path.expanduser('~/.config/code-card/skip.txt'))
